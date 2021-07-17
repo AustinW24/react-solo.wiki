@@ -18,11 +18,11 @@
  * `GET /feed`
  * `POST /feed`
 
-## `/all/feed`
+## `/discover`
  ### **Home page**
  This page displays the user feed which includes posts/playlists from everyone on the site.
- * `GET /feed`
- * `POST /feed`
+ * `GET /discover`
+ * `POST /discover`
 
 
 ## `/my-profile`
