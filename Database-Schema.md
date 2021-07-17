@@ -22,12 +22,14 @@
 
 *`userId `references `Users` table
 
-## Songplays
+## Interactions
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | userId | integer |  not null, FK|
 | postId | integer | not null, FK |
+| liked | boolean | not null |
+| play_count | integer | not null |
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
@@ -36,8 +38,6 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | title | string | not null |
-| content | object |  not null |
-| songs | integer | not null |
 | userId | integer |  not null, FK |
 | postId | integer | not null, FK |
 | createdAt| datetime| not null |
