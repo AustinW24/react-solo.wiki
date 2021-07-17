@@ -9,7 +9,7 @@
 | updatedAt| datetime| not null|
 
 ***
-## Songs
+## Posts
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
@@ -27,9 +27,24 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | userId | integer |  not null, FK|
-| songId | integer | not null, FK |
+| postId | integer | not null, FK |
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
+
+## Playlist
+| Column | Datatype | Details |
+| --- | ----------- | --------|
+| id | integer |  not null, PK|
+| title | string | not null |
+| content | object |  not null |
+| songs | integer | not null |
+| userId | integer |  not null, FK |
+| postId | integer | not null, FK |
+| createdAt| datetime| not null |
+| updatedAt| datetime| not null |
+
+*`userId `references `Users` table
+*`postId `references `Posts` table
 
 ## Likes
 | Column | Datatype | Details |
