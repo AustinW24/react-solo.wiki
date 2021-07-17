@@ -1,1 +1,1 @@
-Welcome to the react-solo wiki!
+Welcome to my react-solo's wiki!
