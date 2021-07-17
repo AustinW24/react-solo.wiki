@@ -48,9 +48,10 @@
 ## `posts/:id/comments`
 
  ### **Sets Playlists**
- This page will show all playlists/sets the user has created.
- * `GET /user/sets/:id/`
- * `POSTS /user/sets/:id`
- * `DELETE /user/sets/:id`
- * `PATCH /user/sets/:id`
- * `PUT /user/sets/:id`
+ This page will show the sets the user has created.
+ * `GET /user/sets`
+ * `POSTS /user/sets`
+ * `DELETE /user/sets`
+ * `PATCH /user/sets`
+ * `PUT /user/sets`
+## `user/sets`
