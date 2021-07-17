@@ -20,7 +20,7 @@
 
 ## `/all/feed`
  ### **Home page**
- This page displays the user feed which includes tweets from everyone on the site.
+ This page displays the user feed which includes posts/playlists from everyone on the site.
  * `GET /feed`
  * `POST /feed`
 
@@ -47,10 +47,10 @@
  * `PUT /posts/:id`
 ## `posts/:id/comments`
 
- ### **Post comment section**
- This page will show all user comments related to that post.
- * `GET /posts/:id/comments`
- * `POSTS /posts/:id/comments`
- * `DELETE /posts/:id/comments`
- * `PATCH /posts/:id/comments`
- * `PUT /posts/:id/comments`
+ ### **Sets Playlists**
+ This page will show all playlists/sets the user has created.
+ * `GET /user/sets/:id/`
+ * `POSTS /user/sets/:id`
+ * `DELETE /user/sets/:id`
+ * `PATCH /user/sets/:id`
+ * `PUT /user/sets/:id`
