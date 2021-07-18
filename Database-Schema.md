@@ -22,24 +22,33 @@
 
 *`userId `references `Users` table
 
-
-
-## Interactions
+# Soundbar
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| userId | integer |  not null, FK|
-| postId | integer | not null, FK |
-| liked | boolean | not null |
-| play_count | integer | not null |
+| commentId | string | allow null |
+| duration | string |  not null, unique|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
+
+
+## Comments
+| Column | Datatype | Details |
+| --- | ----------- | --------|
+| id | integer |  not null, PK|
+| postId | integer |  not null|
+| duration | integer | not null |
+| userId | integer |  not null, FK|
+| createdAt| datetime| not null|
+| updatedAt| datetime| not null|
+
+*`userId `references `Users` table
+*`postId `references `Posts` table
 
 ## Playlist
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| title | string | not null |
 | userId | integer |  not null, FK |
 | postId | integer | not null, FK |
 | createdAt| datetime| not null |
