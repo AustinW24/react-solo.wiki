@@ -2,7 +2,7 @@
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| location | integer | not null |
+| location | string | not null |
 | username | string |  not null, unique|
 | hashedPassword | string |  not null, unique|
 | createdAt| datetime| not null|
@@ -21,6 +21,8 @@
 | updatedAt| datetime| not null|
 
 *`userId `references `Users` table
+
+
 
 ## Interactions
 | Column | Datatype | Details |
