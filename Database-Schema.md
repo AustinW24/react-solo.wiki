@@ -26,7 +26,7 @@
 *`albumId `references `Albums` table
 
 
-# albums
+# Albums
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
