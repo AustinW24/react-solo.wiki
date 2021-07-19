@@ -49,15 +49,14 @@
 *`userId `references `Users` table
 *`songId `references `Songs` table
 
-## Playlist
+## Likes
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| userId | integer |  not null, FK |
-| songId | integer | not null, FK |
-| createdAt| datetime| not null |
-| updatedAt| datetime| not null |
+| songId | integer |  not null, FK |
+| albumId | integer | not null, Fk |
+| createdAt| datetime| not null|
+| updatedAt| datetime| not null|
 
-*`userId `references `Users` table
-*`songId `references `Songs` table
+
 
