@@ -4,30 +4,35 @@
 | id | integer |  not null, PK|
 | location | string | not null |
 | username | string |  not null, unique|
+| email | string | not null, unique |
 | hashedPassword | string |  not null, unique|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
 ***
-## Posts
+## Songs
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
+| userId | integer | not null, FK |
+| albumId | integer | allow null FK |
 | title | string | not null |
-| content | object |  not null|
+| url | string | not null |
 | duration | integer | not null |
-| userId | integer |  not null, FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
 *`userId `references `Users` table
+*`albumId `references `Albums` table
 
-# Soundbar
+
+# albums
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| commentId | string | allow null |
-| duration | string |  not null, unique|
+| title | string | allow null |
+| imageUrl | string | not null |
+| userId | title | not null FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
@@ -37,13 +42,13 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | postId | integer |  not null|
-| duration | integer | not null |
-| userId | integer |  not null, FK|
+| body | text | not null |
+| songId | integer |  not null, FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
 *`userId `references `Users` table
-*`postId `references `Posts` table
+*`songId `references `Songs` table
 
 ## Playlist
 | Column | Datatype | Details |
