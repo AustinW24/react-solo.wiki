@@ -43,6 +43,7 @@
 | id | integer |  not null, PK|
 | body | text | not null |
 | songId | integer |  not null, FK|
+| userId | integer | not null, FK |
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
