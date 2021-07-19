@@ -55,9 +55,15 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | songId | integer |  not null, FK |
+| userId | integer | not null FK |
 | albumId | integer | not null, Fk |
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
+
+*`userId `references `Users` table
+*`songId `references `Songs` table
+*`albumId `references `Albums` table
+
 
 
 
