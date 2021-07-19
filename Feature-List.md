@@ -20,26 +20,28 @@
   * This feature to allow a new user to test the website functionality without having to sign up.
   * The demo user will have limited authorization to certain features.
 
-## Posts 
+*uploads = song/album
+
+## Songs
 * Logged in users
-  * Can create, edit and delete posts.
+  * Can create a song upload, edit the title of a song, and delete a song.
 * Users that are not logged in
-  * Can view posts and view users profile pages.
+  * Can view songs/albums and view users profile pages.
 * All users can
-  * View other users post(s).
-  * View global posts.
+  * View other users uploads.
+  * View global uploads.
 
 ## Comments 
 * Logged in users
-  * Can create, read, update, and delete comments.
+  * Can create, read, and delete comments.
 * All users can
-  * View a post's comments/likes.
+  * View a uploads comments/likes.
  
 ## Likes 
-* For liking a post, logged in users can do the following
-  * Create a like on a post.
-  * Unlike a post (delete).
-* All users can view likes on a post.
+* For liking a song/album, logged in users can do the following
+  * Create a like on a upload.
+  * Unlike a upload (delete).
+* All users can view likes on a upload.
 
 ## Following a user
 * Logged in users can follow another user.
@@ -47,8 +49,15 @@
 
 ## User feed (home page)
 * When logged in, user will be able to see:
-  * All posts for people you follow (follow tab).
-  * All posts (main global feed tab).
+  * All uploads for people you follow (follow tab).
+  * All uploads (main global feed tab).
+
+##Progress Bar
+* as any type of user 
+ * you are able to be redirected to another page and not have it affect the functionality
+of the progress bar(song keeps continuing)
+ * see the duration of the current playing song.
+ * be able to play a song/album
 
 ## README
 * Brief explanation of what the app is and does.
