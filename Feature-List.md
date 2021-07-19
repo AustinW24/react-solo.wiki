@@ -31,6 +31,13 @@
   * View other users uploads.
   * View global uploads.
 
+## Progress Bar
+* as any type of user 
+ * you are able to be redirected to another page and not have it affect the functionality
+of the progress bar(song keeps continuing)
+ * see the duration of the current playing song.
+ * be able to play a song/album
+
 ## Comments 
 * Logged in users
   * Can create, read, and delete comments.
@@ -52,12 +59,6 @@
   * All uploads for people you follow (follow tab).
   * All uploads (main global feed tab).
 
-## Progress Bar
-* as any type of user 
- * you are able to be redirected to another page and not have it affect the functionality
-of the progress bar(song keeps continuing)
- * see the duration of the current playing song.
- * be able to play a song/album
 
 ## README
 * Brief explanation of what the app is and does.
