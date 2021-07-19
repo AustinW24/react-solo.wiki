@@ -41,7 +41,6 @@
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| postId | integer |  not null|
 | body | text | not null |
 | songId | integer |  not null, FK|
 | createdAt| datetime| not null|
@@ -55,19 +54,10 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | userId | integer |  not null, FK |
-| postId | integer | not null, FK |
+| songId | integer | not null, FK |
 | createdAt| datetime| not null |
 | updatedAt| datetime| not null |
 
 *`userId `references `Users` table
-*`postId `references `Posts` table
+*`songId `references `Songs` table
 
-## Likes
-| Column | Datatype | Details |
-| --- | ----------- | --------|
-| id | integer |  not null, PK|
-| liked | boolean |  not null |
-| songId | integer |  not null, FK|
-| userId | integer |  not null, FK|
-| createdAt| datetime| not null|
-| updatedAt| datetime| not null|
