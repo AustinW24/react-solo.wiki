@@ -11,16 +11,16 @@
 ## Authorization
 * Features that are only available once the user logs in:
   * Editing their profile/playlist.
-  * Make, update and delete posts.
-  * Like a post.
-  * Comment on post
-  * View feed.
+  * Make, update and delete their own song/album.
+  * Like a song/album.
+  * Comment on song/album.
+  * View stream.
   * Follow a user.
 * DEMO user
   * This feature to allow a new user to test the website functionality without having to sign up.
   * The demo user will have limited authorization to certain features.
 
-*uploads = song/album
+*uploads === song/album
 
 ## Songs
 * Logged in users
@@ -52,7 +52,7 @@
   * All uploads for people you follow (follow tab).
   * All uploads (main global feed tab).
 
-##Progress Bar
+## Progress Bar
 * as any type of user 
  * you are able to be redirected to another page and not have it affect the functionality
 of the progress bar(song keeps continuing)
